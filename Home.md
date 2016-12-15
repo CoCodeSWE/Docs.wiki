@@ -1,4 +1,6 @@
 # Risorse utili
+## PragmaDB:
+[link al PragmaDB del Team Co.Code](https://sime1.ddns.net/PragmaDB)
 
 ## Latex:
 ### Guide
