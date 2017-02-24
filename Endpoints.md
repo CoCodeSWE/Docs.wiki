@@ -59,3 +59,5 @@ POST per notificare una determinata persona, in ingresso direttive, mittente, de
 
 forse GET per dati necessari alla connessione con websocket per messaggi da destinatario a ospite
 
+## auth
+ vedi endpoint esterni
