@@ -1,4 +1,4 @@
-# ENDPOINT
+# ENDPOINT ESTERNI
 ## ----autenticazione-----
 
 zero12.it/auth/users
@@ -45,3 +45,17 @@ GET per ricevere le direttive che si applicano ad una determinata interazione/
 
 zero.it/impostazioni/functions/:type
 GET per ricevere la "descrizione" della funzione
+
+# ENDPOINT INTERNI
+## impostazioni
+
+vedi endpoint esterni, sono tutti proxy
+
+## notifiche
+
+GET per ricevere la lista dei possibili destinatari, nessun parametro in ingresso
+
+POST per notificare una determinata persona, in ingresso direttive, mittente, destinatario, messaggio da inviare
+
+forse GET per dati necessari alla connessione con websocket per messaggi da destinatario a ospite
+
