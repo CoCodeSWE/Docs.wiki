@@ -6,10 +6,10 @@ GET per lista degli utenti
 POST per registrazione, nel corpo username, ?frase scelta?, vari dati che servono per salvare utente
 
 * zero12.it/auth/users/:username
-*PUT per modifica, nel corpo json con nuovi dati
++ PUT per modifica, nel corpo json con nuovi dati
 (tutti dati, nel caso ripetere dati esistenti perchè deve sovrascrivere)
-** DELETE per eliminare un utente
-** GET per ricevere dati relativi all'utente
++ DELETE per eliminare un utente
++ GET per ricevere dati relativi all'utente
 
 zero12.it/auth/web/:username
 POST per login, nel corpo json con dati necessari al login (pw?)
