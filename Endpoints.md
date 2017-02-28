@@ -43,8 +43,13 @@
 ### /zero12.it/impostazioni/query/nome/cognome/nome-azienda/persona-desiderata
 * GET per ricevere le direttive che si applicano ad una determinata interazione/
 
+### zero.it/impostazioni/functions/
+* GET per ricevere la lista dei tipi di funzione
+* POST per aggiungere un tipo di funzione
+
 ### zero.it/impostazioni/functions/:type
 * GET per ricevere la "descrizione" della funzione
+* PUT per modificare una funzione
 
 # ENDPOINT INTERNI
 ## impostazioni
