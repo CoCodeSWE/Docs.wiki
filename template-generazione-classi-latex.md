@@ -1,21 +1,19 @@
-
 	% subsection{scope::nome}, oppure subsub o paragraph
-
 	\begin{figure}[h]
 		\centering
 		\includegraphics[width=\textwidth,height=\textheight,keepaspectratio]{images/}
 		\caption{didascalia}
 	\end{figure}
+\begin{itemize}
+	\item Nome: ;
+	\item Tipo: ;
+	\item Utilizzo: ;
+	\item Descrizione: ;
+	\item Padre: ;
+	\item Figli:
 	\begin{itemize}
-		\item Nome: ;
-			\item Tipo: ;
-		\item Utilizzo: ;
-		\item Descrizione: ;
-		\item Padre: ;
-		\item Figli:
-		\begin{itemize}
-			% while numfigli>0
-			\item ;
+		% while numfigli>0
+		\item ;
 	\end{itemize}
 	\item Package: ;
 	\item Attributi: ;
@@ -29,7 +27,7 @@
 	\begin{itemize}
 		\item ; % segnatura
 		% descrizione metodo
-    \begin{itemize}
+		\begin{itemize}
 		\item ; % parametro
 		% descrizione parametro    
 		\\
@@ -42,4 +40,5 @@
 		% descrizione azione compiuta in seguito a segnale
 		\\
 	\end{itemize}
-	\end{itemize}
+	
+\end{itemize}
