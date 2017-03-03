@@ -9,6 +9,7 @@
 		\caption{didascalia}
 
 	\end{figure}
+
 \begin{itemize}
 
 	\item Nome: ;
