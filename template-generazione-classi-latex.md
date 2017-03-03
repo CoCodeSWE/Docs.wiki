@@ -1,10 +1,11 @@
-  % subsection{scope::nome}, oppure subsub o paragraph
+
+   % subsection{scope::nome}, oppure subsub o paragraph
 	\begin{figure}[h]
 		\centering
 		\includegraphics[width=\textwidth,height=\textheight,keepaspectratio]{images/}
 		\caption{didascalia}
 	\end{figure}
-\begin{itemize}
+  \begin{itemize}
 	\item Nome: ;
 	\item Tipo: ;
 	\item Utilizzo: ;
