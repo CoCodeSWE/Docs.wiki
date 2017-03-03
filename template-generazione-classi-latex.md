@@ -6,16 +6,16 @@
 		\includegraphics[width=\textwidth,height=\textheight,keepaspectratio]{images/}
 		\caption{didascalia}
 	\end{figure}
-  \begin{itemize}
-	\item Nome: ;
-	\item Tipo: ;
-	\item Utilizzo: ;
-	\item Descrizione: ;
-	\item Padre: ;
-	\item Figli:
-	\begin{itemize}
-		% while numfigli>0
-		\item ;
+  	\begin{itemize}
+		\item Nome: ;
+			\item Tipo: ;
+		\item Utilizzo: ;
+		\item Descrizione: ;
+		\item Padre: ;
+		\item Figli:
+		\begin{itemize}
+			% while numfigli>0
+			\item ;
 	\end{itemize}
 	\item Package: ;
 	\item Attributi: ;
@@ -36,11 +36,10 @@
 	\end{itemize}
 		\\
 	\end{itemize}
-  \item Segnali gestiti: ;
-  \begin{itemize}
-  \item ; % segnale
+	\item Segnali gestiti: ;
+	\begin{itemize}
+	\item ; % segnale
 		% descrizione azione compiuta in seguito a segnale
 		\\
 	\end{itemize}
-	
-\end{itemize}
+	\end{itemize}
