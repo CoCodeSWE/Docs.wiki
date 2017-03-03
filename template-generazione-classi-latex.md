@@ -1,3 +1,4 @@
+codice:
 
    % subsection{scope::nome}, oppure subsub o paragraph
 	\begin{figure}[h]
