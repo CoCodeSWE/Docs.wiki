@@ -5,10 +5,10 @@ conversazione con l'ospite (componente Recorder) e di riprodurre le risposte ric
 Per quanto riguarda invece il back-end, si è ritenuto che il design pattern che meglio si adattasse all'applicazione fosse il pattern dell'
 architettura a Microservizi. Sono stati individuati quattro microservizi da sviluppare, i quali si occupano rispettivamente di
 
--gestire gli utenti (amministratori) del sistema (microservizio Users)
--permettere di inviare messaggi ai membri dell'azienda (microservizio Notification)
--interrogare un'assistente virtuale (VirtualAssistant)
--gestire il comportamento del sistema (Rules)
+- gestire gli utenti (amministratori) del sistema (microservizio Users)
+- permettere di inviare messaggi ai membri dell'azienda (microservizio Notification)
+- interrogare un'assistente virtuale (VirtualAssistant)
+- gestire il comportamento del sistema (Rules)
 
 Oltre a questi sono stati individuati altri due microservizi che verranno utilizzati dal back-end:
 
