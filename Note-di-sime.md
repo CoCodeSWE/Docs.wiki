@@ -2,4 +2,4 @@
 * per login -> guarda agent testLogin, dovrebbe funzionare cosi
 * è da creare anche la lista delle azioni supportate dal backend
 * da modificare notificationService, microservizio rimosso
-* da duplicare `ObserverAdapter`
+* da duplicare `ObserverAdapter` e da impostare l'ereditarietà di tutte le classi observer del backend.
