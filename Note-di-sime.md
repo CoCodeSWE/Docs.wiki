@@ -2,6 +2,6 @@
 * per login -> guarda agent testLogin, dovrebbe funzionare cosi
 * è da creare anche la lista delle azioni supportate dal backend &#10004;
 * ~~da modificare notificationService, microservizio rimosso~~;
-* da duplicare `ObserverAdapter` e da impostare l'ereditarietà di tutte le classi observer del backend.
+* da duplicare `ObserverAdapter` e da impostare l'ereditarietà di tutte le classi observer del backend. &#10004;
 ### 6 aprile
 * da creare lista di task (al momento solo task è slackChannel).
