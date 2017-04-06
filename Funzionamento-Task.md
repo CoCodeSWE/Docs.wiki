@@ -1,0 +1,3 @@
+I task contengono due campi: il primo indica il nome del task, mentre il secondo contiene il codice javascript del task. Quando un microservizio deve applicare una direttiva, per prima cosa deve controllare il tipo del taskInstance. Se il task è supportato, all'interno del campo params di `TaskInstance` si troveranno i parametri con cui applicare il task (ad esempio, nel caso del canale slack, l'id del canale). Il microservizio si occuperà poi di utilizzare questi parametri per soddisfare la sua funzione.
+
+IN FUTURO LE FUNZIONALITÀ SARANNO ESTESE.
