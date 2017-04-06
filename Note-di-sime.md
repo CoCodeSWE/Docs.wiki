@@ -7,3 +7,14 @@
 * da creare lista di task (al momento solo task è slackChannel).
 * `ObserverAdapter` da impostare non astratto dal DB
 
+# TODO
+
+* fan in e fan out
+* test integrazione
+* ~~scramasax~~
+* inserire a mano disegni di package
+* struttura repo codice
+* tracciamento requisiti
+* verbale se pier si degna
+* 
+* VERIFICA
