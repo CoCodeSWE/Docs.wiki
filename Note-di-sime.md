@@ -5,3 +5,5 @@
 * da duplicare `ObserverAdapter` e da impostare l'ereditarietà di tutte le classi observer del backend. &#10004;
 ### 6 aprile
 * da creare lista di task (al momento solo task è slackChannel).
+* `ObserverAdapter` da impostare non astratto dal DB
+
