@@ -36,8 +36,7 @@ Task {
 }
 
 User {
-   first_name: String,
-   last_name: String,
+   name: String,
    password: String,
    slack_channel: String,
    sr_id: String,
