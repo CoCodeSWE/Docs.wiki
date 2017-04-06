@@ -3,3 +3,5 @@
 * è da creare anche la lista delle azioni supportate dal backend
 * da modificare notificationService, microservizio rimosso
 * da duplicare `ObserverAdapter` e da impostare l'ereditarietà di tutte le classi observer del backend.
+### 6 aprile
+* da creare lista di task (al momento solo task è slackChannel).
