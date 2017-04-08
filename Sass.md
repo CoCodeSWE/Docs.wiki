@@ -1,8 +1,7 @@
-Sass è un linguaggio di scripting interpretato in CSS. Viene utilizzato per semplificare la lettura e la scrittura di fogli di stile CSS. Permette le seguenti funzionalità:
+Sass è un linguaggio di scripting interpretato in CSS. Viene utilizzato per semplificare la lettura e la scrittura di fogli di stile CSS. FOrnisce le seguenti funzionalità:
 
 
 \begin{itemize}
-
 
 \item definizione di variabili, per il riutilizzo di informazioni;
 
