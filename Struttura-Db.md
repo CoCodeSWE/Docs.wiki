@@ -4,6 +4,7 @@ Conversation {
       text: String,
       timestamp: String   
    }[],
+   guest_id: String,
    session_id: String
 }
 
