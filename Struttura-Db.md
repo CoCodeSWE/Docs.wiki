@@ -1,9 +1,9 @@
 Conversation {
-   message: {
+   message: [{
       sender: String,
       text: String,
       timestamp: String   
-   }[],
+   }],
    guest_id: String,
    session_id: String
 }
@@ -21,11 +21,11 @@ Rule {
    enabled: boolean,
    id: int,
    name: String,
-   targets: {
+   targets: [{
       company: String,
       member: String,
       name: String
-   }[],
+   }],
    task: {
       params: Object,
       task: String
