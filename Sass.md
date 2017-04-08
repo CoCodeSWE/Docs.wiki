@@ -16,3 +16,6 @@ Sass è un linguaggio di scripting interpretato in CSS. Viene utilizzato per sem
 \end{itemize}
 
 A causa di queste funzionalità, il gruppo ha deciso di utilizzare tale tecnologia per i fogli di stile, invece di utilizzare direttamente il linguaggio CSS3.
+
+### NdP
+si utilizza la sintassi scss
