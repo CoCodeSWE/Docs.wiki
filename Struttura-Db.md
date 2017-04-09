@@ -1,5 +1,5 @@
 Conversation {
-   message: [{
+   messages: [{
       sender: String,
       text: String,
       timestamp: String   
@@ -10,7 +10,7 @@ Conversation {
 
 Guest {
    company: String,
-   conversation: Conversation[],
+   conversations: Conversation[],
    met: String[],
    name: String
 }
