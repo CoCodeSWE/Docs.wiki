@@ -16,8 +16,6 @@ Guest {
 }
 
 Rule {
-   ac_list: String[],
-   ac_mode: int,
    enabled: boolean,
    id: int,
    name: String,
