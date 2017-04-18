@@ -1,1 +1,3 @@
 - manca una descrizione del ritorno di vamodule
+- tipo VAResponse presente ma non definito 
+- tipo di ritorno di VAModule (interfaccia) e ApiAiVAAdapter (implementazione) non combaciano
